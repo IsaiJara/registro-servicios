@@ -1,7 +1,7 @@
 /* Registro de servicios: funciona sin internet.
    Abre siempre desde lo guardado en el teléfono y, si hay señal, descarga la
    versión nueva en segundo plano para la próxima vez que se abra. */
-const CACHE = "registro-20261207132153";
+const CACHE = "registro-20261207134929";
 const ARCHIVOS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));

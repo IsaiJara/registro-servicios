@@ -1,6 +1,6 @@
 {
-  "name": "Registro de servicios – MAS Protección",
-  "short_name": "Registro MAS",
+  "name": "ProCheck",
+  "short_name": "ProCheck",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
