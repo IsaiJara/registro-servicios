@@ -1,6 +1,6 @@
 /* ProCheck: funciona sin internet.
    Con señal abre siempre la versión vigente; sin señal, la guardada en el teléfono. */
-const CACHE = "registro-20261209162230";
+const CACHE = "registro-20261209163255";
 const ARCHIVOS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARCHIVOS.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
